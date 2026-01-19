@@ -1,0 +1,21 @@
+{
+  "name": "learning-backend",
+  "version": "1.0.0",
+  "description": "learning backend using these techstacks like Express Js ,ZOD,Mongoose",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "sanju": "nodemon index.js"
+  },
+  "author": "Aily Sanjay Goud",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.1.4",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
